@@ -1,0 +1,31 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.p8
+*.jks
+*.keystore
+secrets.*
+credentials.*
+.claude/settings.local.json
+.claude-plugin-config.json
+CLAUDE.local.md
+MEMORY.local.md
+
+# System and editor files
+.DS_Store
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
+
+# lefthook sample config, all of it commented out and unused
+lefthook.yml
